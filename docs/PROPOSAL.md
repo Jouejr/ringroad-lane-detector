@@ -1,6 +1,6 @@
 # Capstone Proposal: Ring-Road Lane & Vehicle-Edge Detector
 
-**Course:** CSE381 / CSE5635 Computer Vision · **Catalog brief #2 (Tier 1, 2 people)** · **Team:** Youssef + _partner_
+**Course:** CSE381 / CSE5635 Computer Vision · **Catalog brief #2 (Tier 1)** · **Team:** Youssef (solo)
 
 ## 1. Problem
 We want a lane-marking detector for Cairo Ring-Road-style dashcam footage that is fully classical and explainable. Every decision is a threshold or a geometric rule that can be printed and checked, so a regulator could audit it line by line. That is not possible with a black-box CNN.
@@ -20,12 +20,11 @@ We want a lane-marking detector for Cairo Ring-Road-style dashcam footage that i
 - Own footage: phone-on-dashboard clips of the Ring Road, day and night.
 
 ## 4. Difficulty
-Tier 1, 2 people, about 4 weeks.
-- **Week 1:** single-frame pipeline.
-- **Week 2:** smoothing and the synthetic ground-truth generator.
-- **Week 3:** Ring Road footage, labelling and night tests.
-- **Week 4:** departure warning, report and demo.
-- **Split:** one person owns detection and tuning; the other owns data, evaluation and the warning logic.
+Tier 1. The brief suggests 2 people for ~4 weeks; I am doing it solo, so the scope stays the same but the work is front-loaded:
+- **Done already:** single-frame pipeline, temporal smoothing, synthetic ground-truth generator, departure warning, evaluation on 3 public clips.
+- **Week 1:** record Ring Road footage (day and night, phone on the dashboard) and run the full evaluation on it.
+- **Week 2:** hand-label ~50 frames for pixel error; tune the ROI and thresholds for Cairo roads (faded paint, missing lines).
+- **Week 3:** report and demo video.
 
 ## 5. Best as
 Both: course project and capstone.
